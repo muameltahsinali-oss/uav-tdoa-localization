@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+
+# Generated report intermediates (rebuilt by build_report.py); final PDF/DOCX are kept at the root
+report/build/
+report/UAV_TDOA_Localization_Report.pdf
+report/UAV_TDOA_Localization_Report.docx
+
+# Vercel link data and secrets
+.vercel/
+.env*

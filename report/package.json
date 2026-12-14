@@ -1,0 +1,11 @@
+{
+  "name": "tdoa-uav-report",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "katex": "^0.19.1"
+  }
+}
